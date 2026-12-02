@@ -19,7 +19,7 @@ source venv/bin/activate       # Linux/macOS
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Run server (localhost only)
+# 3. Run server(localhost-3k only)
 cd backend
 python run.py
 
